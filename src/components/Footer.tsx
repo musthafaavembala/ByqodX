@@ -205,14 +205,16 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
               </span>
             </li>
             <li>
-              <span
-                role="img"
-                aria-label="YouTube"
-                title="YouTube"
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-900 text-slate-400"
+              <a
+                href="https://www.youtube.com/@ByqodX"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit BYQODX on YouTube"
+                title="Visit BYQODX on YouTube"
+                className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-900 text-slate-400 transition-all duration-200 hover:-translate-y-0.5 hover:border-lime-500/40 hover:text-lime-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400"
               >
                 <YouTubeBrandIcon className="h-5 w-5" />
-              </span>
+              </a>
             </li>
             <li>
               <span
