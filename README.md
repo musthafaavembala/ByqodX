@@ -1,6 +1,6 @@
-# Devlophic Portfolio
+# ByqodX Portfolio
 
-Devlophic is a React, TypeScript, and Vite portfolio with an Express development server and Cloudflare Pages Functions for production APIs.
+ByqodX is a React, TypeScript, and Vite portfolio with an Express development server and Cloudflare Pages Functions for production APIs.
 
 ## Local development
 
@@ -17,7 +17,7 @@ The Node version is pinned in `.node-version` and `.nvmrc`. If `data/admin.json`
 
 Configure the Pages project with:
 
-- Repository: `musthafaavembala/devlophic`
+- Repository: `musthafaavembala/byqodx`
 - Production branch: `main`
 - Root directory: `/`
 - Build command: `npm run build`

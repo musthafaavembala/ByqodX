@@ -10,11 +10,11 @@ export const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({ catego
   const getCategoryIcon = (id: string) => {
     switch (id) {
       case 'tech-frontend':
-        return <Code className="w-5 h-5 text-cyan-400" />;
+        return <Code className="w-5 h-5 text-lime-400" />;
       case 'tech-backend':
-        return <Server className="w-5 h-5 text-emerald-400" />;
+        return <Server className="w-5 h-5 text-lime-400" />;
       case 'tech-database':
-        return <Database className="w-5 h-5 text-blue-400" />;
+        return <Database className="w-5 h-5 text-lime-400" />;
       case 'tech-infrastructure':
       default:
         return <Cpu className="w-5 h-5 text-purple-400" />;
@@ -24,12 +24,12 @@ export const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({ catego
   return (
     <section id="technologies" className="py-24 relative overflow-hidden">
       {/* Background Glow */}
-      <div className="orb-glow w-[450px] h-[450px] -bottom-20 -left-20 bg-blue-600/10 pointer-events-none" />
+      <div className="orb-glow w-[450px] h-[450px] -bottom-20 -left-20 bg-lime-600/10 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-lime-500/30 text-lime-400 text-xs font-bold uppercase tracking-wider mb-4">
             <Terminal className="w-3.5 h-3.5" />
             <span>Our Technical Expertise</span>
           </div>
@@ -37,7 +37,7 @@ export const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({ catego
             Technologies & <span className="gradient-text">Frameworks</span>
           </h2>
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-            Devlophic builds websites using modern, industry-standard stacks. We select the ideal architectural tools to guarantee peak load speeds, rigorous data security, and seamless maintainability.
+            ByqodX builds websites using modern, industry-standard stacks. We select the ideal architectural tools to guarantee peak load speeds, rigorous data security, and seamless maintainability.
           </p>
         </div>
 
@@ -65,10 +65,10 @@ export const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({ catego
                 {cat.technologies.map((tech, idx) => (
                   <div
                     key={idx}
-                    className="p-3.5 rounded-xl bg-slate-900/90 border border-white/5 hover:border-cyan-500/30 transition-all duration-200 group"
+                    className="p-3.5 rounded-xl bg-slate-900/90 border border-white/5 hover:border-lime-500/30 transition-all duration-200 group"
                   >
                     <div className="flex items-center justify-between mb-1.5">
-                      <span className="font-semibold text-sm text-slate-100 group-hover:text-cyan-300 transition-colors">
+                      <span className="font-semibold text-sm text-slate-100 group-hover:text-lime-300 transition-colors">
                         {tech.name}
                       </span>
                       {tech.tag && (

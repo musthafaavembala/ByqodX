@@ -171,13 +171,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
   return (
     <section id="contact" className="py-24 relative overflow-hidden bg-[#07090e]">
       {/* Background Neon Orbs */}
-      <div className="orb-glow w-[500px] h-[500px] -bottom-40 right-10 bg-emerald-500/10 pointer-events-none" />
-      <div className="orb-glow w-[400px] h-[400px] top-10 -left-20 bg-cyan-500/10 pointer-events-none" />
+      <div className="orb-glow w-[500px] h-[500px] -bottom-40 right-10 bg-lime-500/10 pointer-events-none" />
+      <div className="orb-glow w-[400px] h-[400px] top-10 -left-20 bg-lime-500/10 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-cyan-500/30 text-cyan-400 text-xs font-bold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-lime-500/30 text-lime-400 text-xs font-bold uppercase tracking-wider mb-4">
             <MessageCircle className="w-3.5 h-3.5" />
             <span>Start A Conversation</span>
           </div>
@@ -197,13 +197,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 Direct Communication Channels
               </h3>
               <p className="text-xs text-slate-400 leading-relaxed mb-6">
-                Connect directly with the Devlophic team. We prioritize clear, agile freelance collaboration with no middleman delays.
+                Connect directly with the ByqodX team. We prioritize clear, agile freelance collaboration with no middleman delays.
               </p>
 
               {/* Email Card */}
               <div className="gradient-border-card p-5 rounded-2xl flex items-center justify-between group">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-cyan-950/60 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
+                  <div className="w-11 h-11 rounded-xl bg-lime-950/60 border border-lime-500/30 flex items-center justify-center text-lime-400">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -212,7 +212,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     </span>
                     <a
                       href={`mailto:${content.contact.email}`}
-                      className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors"
+                      className="text-sm font-semibold text-white hover:text-lime-300 transition-colors"
                     >
                       {content.contact.email}
                     </a>
@@ -223,14 +223,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   className="p-2 rounded-lg bg-slate-800 text-slate-400 hover:text-white transition-colors"
                   title="Copy Email"
                 >
-                  {copiedEmail ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
+                  {copiedEmail ? <Check className="w-4 h-4 text-lime-400" /> : <Copy className="w-4 h-4" />}
                 </button>
               </div>
 
               {/* WhatsApp & Call Card */}
               <div className="gradient-border-card p-5 rounded-2xl flex items-center justify-between group">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-emerald-950/60 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                  <div className="w-11 h-11 rounded-xl bg-lime-950/60 border border-lime-500/30 flex items-center justify-center text-lime-400">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
@@ -239,7 +239,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     </span>
                     <a
                       href={`tel:${content.contact.phone}`}
-                      className="text-sm font-semibold text-white hover:text-emerald-300 transition-colors"
+                      className="text-sm font-semibold text-white hover:text-lime-300 transition-colors"
                     >
                       {content.contact.phone}
                     </a>
@@ -250,7 +250,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   className="p-2 rounded-lg bg-slate-800 text-slate-400 hover:text-white transition-colors"
                   title="Copy Number"
                 >
-                  {copiedPhone ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
+                  {copiedPhone ? <Check className="w-4 h-4 text-lime-400" /> : <Copy className="w-4 h-4" />}
                 </button>
               </div>
 
@@ -271,7 +271,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         Official Instagram
                       </span>
                       <span className="text-sm font-semibold text-white group-hover:text-pink-300 transition-colors">
-                        @devlophic
+                        @byqodx
                       </span>
                     </div>
                   </div>
@@ -281,8 +281,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             </div>
 
             {/* Direct WhatsApp Callout Banner */}
-            <div className="p-6 rounded-2xl bg-gradient-to-br from-emerald-950/80 to-slate-900 border border-emerald-500/30">
-              <div className="flex items-center gap-2 text-emerald-400 font-bold text-sm mb-2">
+            <div className="p-6 rounded-2xl bg-gradient-to-br from-lime-950/80 to-slate-900 border border-lime-500/30">
+              <div className="flex items-center gap-2 text-lime-400 font-bold text-sm mb-2">
                 <MessageCircle className="w-4 h-4" />
                 <span>Instant Consultation on WhatsApp</span>
               </div>
@@ -293,7 +293,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 href={whatsAppDirectUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-lg shadow-emerald-500/20"
+                className="w-full py-2.5 px-4 rounded-xl bg-lime-500 hover:bg-lime-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-lg shadow-lime-500/20"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>Chat on WhatsApp</span>
@@ -313,14 +313,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
               {submitted ? (
                 <div className="py-12 text-center flex flex-col items-center">
-                  <div className="w-16 h-16 rounded-full bg-emerald-950 border border-emerald-500/50 flex items-center justify-center mb-4 text-emerald-400">
+                  <div className="w-16 h-16 rounded-full bg-lime-950 border border-lime-500/50 flex items-center justify-center mb-4 text-lime-400">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
                   <h4 className="font-heading text-2xl font-bold text-white mb-2">
                     WhatsApp Opened
                   </h4>
                   <p className="text-slate-300 text-sm max-w-md mb-6">
-                    Your enquiry is ready in WhatsApp. Review the details and tap Send there to deliver it to Devlophic.
+                    Your enquiry is ready in WhatsApp. Review the details and tap Send there to deliver it to ByqodX.
                   </p>
                   {submissionWarning && (
                     <p className="text-amber-300 text-xs max-w-md mb-5" role="status">
@@ -332,7 +332,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       href={whatsappUrl || whatsAppDirectUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-6 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs flex items-center justify-center gap-2"
+                      className="px-6 py-2.5 rounded-xl bg-lime-500 text-slate-950 font-bold text-xs flex items-center justify-center gap-2"
                     >
                       <MessageCircle className="w-4 h-4" />
                       <span>Reopen WhatsApp Enquiry</span>
@@ -370,7 +370,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                             href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600/30 border border-emerald-400/40 text-emerald-300 hover:text-white hover:bg-emerald-600/50 font-semibold text-[11px] transition-colors"
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-lime-600/30 border border-lime-400/40 text-lime-300 hover:text-white hover:bg-lime-600/50 font-semibold text-[11px] transition-colors"
                           >
                             <MessageCircle className="w-3.5 h-3.5" />
                             <span>Open WhatsApp Enquiry</span>
@@ -392,7 +392,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="e.g. Alex Vance or Nexus Corp"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                       />
                     </div>
 
@@ -407,7 +407,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="you@company.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                       />
                     </div>
                   </div>
@@ -425,7 +425,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         placeholder="e.g. +91 9876543210"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                       />
                     </div>
 
@@ -437,7 +437,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         required
                         value={formData.serviceCategory}
                         onChange={(e) => setFormData({ ...formData, serviceCategory: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                       >
                         <option value="Business Website">Business Website</option>
                         <option value="Portfolio Website">Portfolio Website</option>
@@ -458,7 +458,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       placeholder="Please describe your website goals, target audience, any reference websites you like, or special features needed..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors resize-none"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors resize-none"
                     />
                   </div>
 

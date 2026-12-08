@@ -80,7 +80,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     return new Response(
       JSON.stringify({
         success: true,
-        message: 'Inquiry received successfully. The Devlophic team will get back to you shortly.',
+        message: 'Inquiry received successfully. The ByqodX team will get back to you shortly.',
         submissionId: id
       }),
       { status: 201, headers: corsHeaders }

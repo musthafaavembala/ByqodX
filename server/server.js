@@ -64,19 +64,6 @@ app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 app.use('/public', express.static(path.join(__dirname, '..', 'public')));
 app.use('/uploads', express.static(UPLOADS_DIR));
 
-// Serve devlophiclogo.jpeg directly
-app.get('/devlophiclogo.jpeg', (req, res) => {
-  const logoPath = path.join(__dirname, '..', 'public', 'devlophiclogo.jpeg');
-  if (fs.existsSync(logoPath)) {
-    return res.sendFile(logoPath);
-  }
-  const rootLogoPath = path.join(__dirname, '..', 'devlophiclogo.jpeg');
-  if (fs.existsSync(rootLogoPath)) {
-    return res.sendFile(rootLogoPath);
-  }
-  res.status(404).send('Logo not found');
-});
-
 // Rate limiting for login
 const loginAttempts = new Map();
 function rateLimitLogin(req, res, next) {
@@ -160,7 +147,7 @@ app.post('/api/contact', (req, res) => {
 
     res.status(201).json({
       success: true,
-      message: 'Inquiry received successfully. The Devlophic team will get back to you shortly.',
+      message: 'Inquiry received successfully. The ByqodX team will get back to you shortly.',
       submissionId: submission.id
     });
   } catch (err) {
@@ -199,7 +186,7 @@ app.post('/api/auth/login', rateLimitLogin, (req, res) => {
       user: {
         username,
         role: 'admin',
-        brand: 'Devlophic'
+        brand: 'ByqodX'
       }
     });
   } catch (err) {
@@ -243,7 +230,7 @@ app.put('/api/content', authenticateToken, (req, res) => {
     }
 
     // Enforce business brand rules
-    newContent.brandName = "Devlophic";
+    newContent.brandName = "ByqodX";
     // Never allow location to be injected
     if (newContent.contact) {
       delete newContent.contact.location;
@@ -297,7 +284,7 @@ app.post('/api/projects', authenticateToken, (req, res) => {
       liveUrl: req.body.liveUrl || '',
       githubUrl: req.body.githubUrl || '',
       externalUrl: req.body.externalUrl || '',
-      imageUrl: req.body.imageUrl || '/devlophiclogo.jpeg',
+      imageUrl: req.body.imageUrl || '/uploads/logo.png',
       featured: Boolean(req.body.featured),
       order: content.projects.length + 1
     };
@@ -377,5 +364,5 @@ app.use((req, res, next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Devlophic API Server running on port ${PORT}`);
+  console.log(`ByqodX API Server running on port ${PORT}`);
 });

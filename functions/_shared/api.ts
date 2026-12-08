@@ -255,7 +255,7 @@ export async function verifyAdminToken(
 
 export function sanitizeContent(value: Record<string, unknown>): WebsiteContent {
   const content = structuredClone(value) as unknown as WebsiteContent;
-  content.brandName = 'Devlophic';
+  content.brandName = 'ByqodX';
   if (content.contact && typeof content.contact === 'object') {
     const contact = content.contact as WebsiteContent['contact'] & Record<string, unknown>;
     delete contact.location;

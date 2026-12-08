@@ -31,8 +31,8 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onSuccess, onCancel }) =
         throw new Error(data.error || 'Invalid credentials');
       }
 
-      localStorage.setItem('devlophic_admin_token', data.token);
-      localStorage.setItem('devlophic_admin_user', JSON.stringify(data.user));
+      localStorage.setItem('byqodx_admin_token', data.token);
+      localStorage.setItem('byqodx_admin_user', JSON.stringify(data.user));
       onSuccess(data.token, data.user);
     } catch (err: any) {
       setError(err.message || 'Login failed. Please verify credentials.');
@@ -43,7 +43,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onSuccess, onCancel }) =
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-in fade-in duration-200">
-      <div className="gradient-border-card max-w-md w-full rounded-2xl p-6 sm:p-8 relative bg-[#090d15] shadow-2xl shadow-cyan-950/40">
+      <div className="gradient-border-card max-w-md w-full rounded-2xl p-6 sm:p-8 relative bg-[#090d15] shadow-2xl shadow-lime-950/40">
         <button
           onClick={onCancel}
           className="absolute top-5 left-5 p-2 rounded-xl bg-slate-900 border border-white/10 text-slate-400 hover:text-white transition-colors flex items-center gap-1.5 text-xs"
@@ -53,17 +53,17 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onSuccess, onCancel }) =
         </button>
 
         <div className="text-center pt-8 pb-4">
-          <div className="w-14 h-14 rounded-2xl overflow-hidden p-[2px] bg-gradient-to-tr from-blue-600 via-cyan-400 to-emerald-400 mx-auto mb-4 shadow-lg shadow-cyan-500/20">
+          <div className="w-14 h-14 rounded-2xl overflow-hidden p-[2px] bg-gradient-to-tr from-lime-600 via-lime-400 to-yellow-300 mx-auto mb-4 shadow-lg shadow-lime-500/20">
             <div className="w-full h-full bg-[#080B10] rounded-[14px] overflow-hidden flex items-center justify-center">
               <img
-                src="/devlophiclogo.jpeg"
-                alt="Devlophic"
+                src="/uploads/logo.png"
+                alt="ByqodX Logo"
                 className="w-full h-full object-contain"
               />
             </div>
           </div>
           <h2 className="font-heading text-2xl font-extrabold text-white">
-            Devlophic Control Center
+            ByqodX Control Center
           </h2>
           <p className="text-xs text-slate-400 mt-1">
             Secure admin authentication for website content management
@@ -91,7 +91,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onSuccess, onCancel }) =
                 required
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                className="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                 placeholder="Enter username"
               />
             </div>
@@ -110,7 +110,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({ onSuccess, onCancel }) =
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-cyan-400 transition-colors"
+                className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white placeholder-slate-500 text-xs sm:text-sm focus:outline-none focus:border-lime-400 transition-colors"
                 placeholder="Enter password"
               />
               <button

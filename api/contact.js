@@ -28,7 +28,7 @@ export default async function handler(req, res) {
 
     return res.status(201).json({
       success: true,
-      message: 'Inquiry received successfully. The Devlophic team will get back to you shortly.',
+      message: 'Inquiry received successfully. The ByqodX team will get back to you shortly.',
       submissionId
     });
   } catch (err) {

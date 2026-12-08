@@ -24,15 +24,15 @@ const galleryItems = [
   { title: 'Form & Function', category: 'Branding', color: 'from-rose-200 to-orange-100' },
   { title: 'Quiet Spaces', category: 'Interiors', color: 'from-amber-100 to-stone-300' },
   { title: 'New Rituals', category: 'Campaigns', color: 'from-violet-200 to-indigo-300' },
-  { title: 'Soft Geometry', category: 'Branding', color: 'from-lime-200 to-emerald-300' },
-  { title: 'Open House', category: 'Interiors', color: 'from-sky-200 to-blue-300' },
+  { title: 'Soft Geometry', category: 'Branding', color: 'from-lime-200 to-lime-300' },
+  { title: 'Open House', category: 'Interiors', color: 'from-lime-200 to-yellow-300' },
   { title: 'Objects in Motion', category: 'Campaigns', color: 'from-pink-200 to-fuchsia-300' }
 ];
 
 const shopItems = [
   { name: 'Arc Table Light', type: 'Lighting', price: 189, icon: '◉', color: 'bg-amber-100' },
   { name: 'Forma Lounge Chair', type: 'Furniture', price: 649, icon: '▰', color: 'bg-stone-200' },
-  { name: 'Ripple Glass Set', type: 'Objects', price: 48, icon: '◌', color: 'bg-sky-100' },
+  { name: 'Ripple Glass Set', type: 'Objects', price: 48, icon: '◌', color: 'bg-lime-100' },
   { name: 'Sculpted Side Table', type: 'Furniture', price: 320, icon: '◒', color: 'bg-rose-100' }
 ];
 
@@ -57,7 +57,7 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
       <main className="min-h-screen bg-slate-950 text-white grid place-items-center p-6">
         <div className="text-center">
           <h1 className="text-2xl font-bold mb-3">Demo not found</h1>
-          <a className="text-cyan-300 underline" href="/">Return to Devlophic</a>
+          <a className="text-lime-300 underline" href="/">Return to ByqodX</a>
         </div>
       </main>
     );
@@ -67,8 +67,8 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
 
   const header = (dark = false) => (
     <header className={`relative z-10 flex items-center justify-between px-5 sm:px-10 lg:px-16 py-5 ${dark ? 'text-white' : 'text-slate-900'}`}>
-      <a href="/" className="inline-flex items-center gap-2 text-xs font-semibold opacity-70 hover:opacity-100" aria-label="Back to Devlophic">
-        <ArrowLeft className="w-4 h-4" /> Devlophic
+      <a href="/" className="inline-flex items-center gap-2 text-xs font-semibold opacity-70 hover:opacity-100" aria-label="Back to ByqodX">
+        <ArrowLeft className="w-4 h-4" /> ByqodX
       </a>
       <a href={`/demo/${projectSlug}`} className="font-bold tracking-tight text-lg">{project.name}</a>
       <button onClick={() => setMenuOpen((open) => !open)} className="p-2 rounded-full hover:bg-black/5" aria-label="Toggle navigation">
@@ -95,7 +95,7 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
               <p className="mt-6 max-w-xl text-lg text-slate-600 leading-relaxed">Clear strategy for ambitious teams. We turn complex challenges into focused plans, measurable progress, and lasting growth.</p>
               <a href="#services" className="mt-8 inline-flex items-center gap-3 rounded-full bg-teal-800 px-6 py-3.5 text-white font-semibold hover:bg-teal-700">Explore our approach <ArrowRight className="w-4 h-4" /></a>
             </div>
-            <div className="min-h-72 sm:min-h-96 rounded-[2rem] bg-gradient-to-br from-teal-100 via-cyan-50 to-amber-100 p-8 sm:p-12 flex items-end">
+            <div className="min-h-72 sm:min-h-96 rounded-[2rem] bg-gradient-to-br from-teal-100 via-lime-50 to-amber-100 p-8 sm:p-12 flex items-end">
               <div className="w-full rounded-2xl bg-white/80 backdrop-blur p-6 shadow-lg">
                 <p className="text-xs uppercase tracking-widest text-slate-500">The growth outlook</p>
                 <div className="flex items-end justify-between mt-4">
@@ -195,7 +195,7 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
             <a href="#plans" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-violet-600 px-6 py-3.5 font-semibold text-white hover:bg-violet-700">Explore plans <ArrowRight className="w-4 h-4" /></a>
             <div className="mx-auto mt-14 max-w-3xl rounded-3xl bg-slate-950 p-5 sm:p-8 text-left text-white shadow-2xl">
               <div className="flex items-center justify-between text-sm text-slate-400"><span>Revenue overview</span><span>Last 30 days</span></div>
-              <div className="mt-5 flex items-end justify-between"><strong className="text-4xl sm:text-5xl">$48,294.00</strong><span className="text-emerald-300 text-sm">↗ 18.6%</span></div>
+              <div className="mt-5 flex items-end justify-between"><strong className="text-4xl sm:text-5xl">$48,294.00</strong><span className="text-lime-300 text-sm">↗ 18.6%</span></div>
               <div className="mt-8 flex h-24 items-end gap-2">{[38, 55, 45, 70, 50, 82, 64, 95, 73, 100, 79, 88, 65, 92].map((height, index) => <div key={index} className="flex-1 rounded-t bg-gradient-to-t from-violet-800 to-violet-400" style={{ height: `${height}%` }} />)}</div>
             </div>
           </div>
@@ -219,7 +219,7 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
                 <input type="email" required value={waitlistEmail} onChange={(event) => { setWaitlistEmail(event.target.value); setWaitlistJoined(false); }} placeholder="you@company.com" className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-4 py-3" />
                 <button className="rounded-xl bg-violet-600 px-5 py-3 font-semibold text-white">Join</button>
               </div>
-              {waitlistJoined && <p className="mt-3 text-sm text-emerald-700" role="status">Thanks — you are on the demo update list.</p>}
+              {waitlistJoined && <p className="mt-3 text-sm text-lime-700" role="status">Thanks — you are on the demo update list.</p>}
             </form>
           </div>
         </section>
@@ -279,10 +279,10 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
       {!workspaceOpen ? (
         <section id="demo-content" className="px-5 sm:px-10 lg:px-16 py-16 sm:py-28">
           <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-            <div><span className="inline-flex items-center gap-2 rounded-full border border-emerald-300/20 bg-emerald-300/10 px-3 py-1 text-xs text-emerald-200"><span className="w-2 h-2 rounded-full bg-emerald-300" /> Your projects, in sync</span>
-              <h1 className="mt-7 text-5xl sm:text-7xl font-semibold tracking-tight">Good work.<br /><span className="text-emerald-300">Less busywork.</span></h1>
+            <div><span className="inline-flex items-center gap-2 rounded-full border border-lime-300/20 bg-lime-300/10 px-3 py-1 text-xs text-lime-200"><span className="w-2 h-2 rounded-full bg-lime-300" /> Your projects, in sync</span>
+              <h1 className="mt-7 text-5xl sm:text-7xl font-semibold tracking-tight">Good work.<br /><span className="text-lime-300">Less busywork.</span></h1>
               <p className="mt-6 max-w-lg text-lg text-slate-400">A calm, secure space for teams and clients to keep every project, update, and next step together.</p>
-              <button onClick={() => setWorkspaceOpen(true)} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-emerald-300 px-6 py-3.5 font-semibold text-slate-950 hover:bg-emerald-200">Explore workspace <ArrowRight className="w-4 h-4" /></button>
+              <button onClick={() => setWorkspaceOpen(true)} className="mt-8 inline-flex items-center gap-2 rounded-xl bg-lime-300 px-6 py-3.5 font-semibold text-slate-950 hover:bg-lime-200">Explore workspace <ArrowRight className="w-4 h-4" /></button>
               <p className="mt-3 text-xs text-slate-500">Interactive product preview — no account or personal information required.</p>
             </div>
             <WorkspacePreview />
@@ -293,18 +293,18 @@ export const ProjectDemo: React.FC<ProjectDemoProps> = ({ slug }) => {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-wrap items-center justify-between gap-4 mb-7">
               <div><p className="text-sm text-slate-400">Tuesday, October 14</p><h1 className="text-2xl sm:text-3xl font-semibold mt-1">Good morning, Alex</h1></div>
-              <button onClick={() => setWorkspaceOpen(false)} className="text-sm text-emerald-200 hover:text-white">Close preview</button>
+              <button onClick={() => setWorkspaceOpen(false)} className="text-sm text-lime-200 hover:text-white">Close preview</button>
             </div>
             <div className="grid lg:grid-cols-[220px_1fr] gap-5">
               <aside className="rounded-2xl border border-white/10 bg-white/[.03] p-4">
                 <p className="text-xs uppercase tracking-widest text-slate-500 mb-3">Workspace</p>
-                {['Overview', 'Projects', 'Files', 'Schedule'].map((item, index) => <div key={item} className={`rounded-lg px-3 py-2.5 text-sm ${index === 0 ? 'bg-emerald-300/10 text-emerald-200' : 'text-slate-400'}`}>{item}</div>)}
+                {['Overview', 'Projects', 'Files', 'Schedule'].map((item, index) => <div key={item} className={`rounded-lg px-3 py-2.5 text-sm ${index === 0 ? 'bg-lime-300/10 text-lime-200' : 'text-slate-400'}`}>{item}</div>)}
               </aside>
               <div className="space-y-5">
                 <div className="grid sm:grid-cols-3 gap-4">{[['Active projects', '04'], ['Completed this month', '12'], ['Next milestone', 'Oct 18']].map(([label, value]) => <div key={label} className="rounded-2xl border border-white/10 bg-white/[.03] p-5"><p className="text-sm text-slate-400">{label}</p><p className="mt-3 text-2xl font-semibold">{value}</p></div>)}</div>
                 <div className="rounded-2xl border border-white/10 bg-white/[.03] p-5 sm:p-7">
-                  <div className="flex justify-between gap-4"><div><p className="text-sm text-emerald-200">Website redesign</p><h2 className="mt-1 text-xl font-semibold">Northstar Studio</h2></div><span className="h-fit rounded-full bg-emerald-300/10 px-3 py-1 text-xs text-emerald-200">In progress</span></div>
-                  <div className="mt-7 space-y-4">{[['Discovery & strategy', 'Complete'], ['Visual direction', 'Complete'], ['Development', 'In progress'], ['Launch & handoff', 'Upcoming']].map(([task, status], index) => <div key={task} className="flex items-center gap-3 border-t border-white/5 pt-4"><span className={`grid h-7 w-7 place-items-center rounded-full ${index < 2 ? 'bg-emerald-300 text-slate-950' : 'border border-white/20 text-slate-500'}`}>{index < 2 ? <Check className="w-4 h-4" /> : index + 1}</span><span className="flex-1 text-sm">{task}</span><span className="text-xs text-slate-400">{status}</span></div>)}</div>
+                  <div className="flex justify-between gap-4"><div><p className="text-sm text-lime-200">Website redesign</p><h2 className="mt-1 text-xl font-semibold">Northstar Studio</h2></div><span className="h-fit rounded-full bg-lime-300/10 px-3 py-1 text-xs text-lime-200">In progress</span></div>
+                  <div className="mt-7 space-y-4">{[['Discovery & strategy', 'Complete'], ['Visual direction', 'Complete'], ['Development', 'In progress'], ['Launch & handoff', 'Upcoming']].map(([task, status], index) => <div key={task} className="flex items-center gap-3 border-t border-white/5 pt-4"><span className={`grid h-7 w-7 place-items-center rounded-full ${index < 2 ? 'bg-lime-300 text-slate-950' : 'border border-white/20 text-slate-500'}`}>{index < 2 ? <Check className="w-4 h-4" /> : index + 1}</span><span className="flex-1 text-sm">{task}</span><span className="text-xs text-slate-400">{status}</span></div>)}</div>
                 </div>
               </div>
             </div>
@@ -320,8 +320,8 @@ const ArrowDown = () => <ArrowUpRight className="w-4 h-4" />;
 
 const WorkspacePreview = () => (
   <div className="rounded-3xl border border-white/10 bg-white/[.04] p-5 sm:p-7 shadow-2xl">
-    <div className="flex items-center gap-2 border-b border-white/10 pb-4"><span className="w-2.5 h-2.5 bg-red-400 rounded-full" /><span className="w-2.5 h-2.5 bg-amber-300 rounded-full" /><span className="w-2.5 h-2.5 bg-emerald-300 rounded-full" /><span className="ml-auto text-xs text-slate-500">synapse workspace</span></div>
-    <div className="mt-6 flex gap-4"><div className="hidden sm:block w-28 space-y-3">{['Overview', 'Projects', 'Schedule'].map((item) => <div key={item} className="h-2 rounded bg-white/10" />)}</div><div className="flex-1 space-y-3"><div className="h-16 rounded-xl bg-emerald-300/10 border border-emerald-300/10" /><div className="grid grid-cols-2 gap-3"><div className="h-24 rounded-xl bg-white/5" /><div className="h-24 rounded-xl bg-white/5" /></div><div className="h-28 rounded-xl bg-white/5" /></div></div>
+    <div className="flex items-center gap-2 border-b border-white/10 pb-4"><span className="w-2.5 h-2.5 bg-red-400 rounded-full" /><span className="w-2.5 h-2.5 bg-amber-300 rounded-full" /><span className="w-2.5 h-2.5 bg-lime-300 rounded-full" /><span className="ml-auto text-xs text-slate-500">synapse workspace</span></div>
+    <div className="mt-6 flex gap-4"><div className="hidden sm:block w-28 space-y-3">{['Overview', 'Projects', 'Schedule'].map((item) => <div key={item} className="h-2 rounded bg-white/10" />)}</div><div className="flex-1 space-y-3"><div className="h-16 rounded-xl bg-lime-300/10 border border-lime-300/10" /><div className="grid grid-cols-2 gap-3"><div className="h-24 rounded-xl bg-white/5" /><div className="h-24 rounded-xl bg-white/5" /></div><div className="h-28 rounded-xl bg-white/5" /></div></div>
   </div>
 );
 
@@ -329,7 +329,7 @@ const DemoFooter: React.FC<{ name: string; dark?: boolean }> = ({ name, dark = f
   <footer className={`border-t px-5 sm:px-10 lg:px-16 py-7 ${dark ? 'border-white/10 text-slate-400' : 'border-slate-200 text-slate-500'}`}>
     <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm">
       <span>{name} · Interactive project demo</span>
-      <a href="/" className="inline-flex items-center gap-2 hover:opacity-70"><ArrowLeft className="w-4 h-4" /> Return to Devlophic</a>
+      <a href="/" className="inline-flex items-center gap-2 hover:opacity-70"><ArrowLeft className="w-4 h-4" /> Return to ByqodX</a>
     </div>
   </footer>
 );

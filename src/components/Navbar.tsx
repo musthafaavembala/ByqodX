@@ -22,7 +22,7 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
     { name: 'Services', href: '#services' },
     { name: 'Technologies', href: '#technologies' },
     { name: 'Portfolio', href: '#projects' },
-    { name: 'About Devlophic', href: '#about' },
+    { name: 'About ByqodX', href: '#about' },
     { name: 'Contact', href: '#contact' }
   ];
 
@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#080B10]/85 backdrop-blur-md border-b border-white/10 shadow-2xl shadow-cyan-950/20 py-3'
+          ? 'bg-[#080B10]/85 backdrop-blur-md border-b border-white/10 shadow-2xl shadow-lime-950/20 py-3'
           : 'bg-transparent py-5'
       }`}
     >
@@ -47,23 +47,23 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
           {/* Logo & Brand */}
           <a
             href="#"
-            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-cyan-500 rounded-lg p-1"
+            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-lime-500 rounded-lg p-1"
           >
-            <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-blue-600 via-cyan-400 to-emerald-400 shadow-lg shadow-cyan-500/20 group-hover:shadow-cyan-400/40 transition-all duration-300">
+            <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-lime-600 via-lime-400 to-yellow-300 shadow-lg shadow-lime-500/20 group-hover:shadow-yellow-400/40 transition-all duration-300">
               <div className="w-full h-full bg-[#080B10] rounded-[10px] overflow-hidden flex items-center justify-center">
                 <img
-                  src="/devlophiclogo.jpeg"
-                  alt="Devlophic Official Logo"
+                  src="/uploads/logo.png"
+                  alt="ByqodX Logo"
                   className="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
             </div>
             <div className="flex flex-col">
               <span className="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-white flex items-center gap-1.5">
-                {content.brandName || 'Devlophic'}
-                <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                {content.brandName || 'ByqodX'}
+                <span className="inline-block w-2 h-2 rounded-full bg-lime-400 animate-pulse"></span>
               </span>
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-cyan-400/90 -mt-1">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-lime-400/90 -mt-1">
                 Website Development
               </span>
             </div>
@@ -90,10 +90,10 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
           <div className="hidden md:flex items-center gap-3">
             {/* WhatsApp Quick Action */}
             <a
-              href={`https://wa.me/91${content.contact.whatsapp.replace(/[^0-9]/g, '')}?text=Hello%20Devlophic,%20I%20would%20like%20to%20discuss%20a%20website%20development%20project.`}
+              href={`https://wa.me/91${content.contact.whatsapp.replace(/[^0-9]/g, '')}?text=Hello%20ByqodX,%20I%20would%20like%20to%20discuss%20a%20website%20development%20project.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-emerald-400 hover:text-emerald-300 bg-emerald-950/40 border border-emerald-500/30 hover:border-emerald-400/60 rounded-lg transition-all duration-200"
+              className="flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-lime-400 hover:text-lime-300 bg-lime-950/40 border border-lime-500/30 hover:border-lime-400/60 rounded-lg transition-all duration-200"
               title="Chat on WhatsApp"
             >
               <MessageSquare className="w-3.5 h-3.5" />
@@ -148,10 +148,10 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
           </div>
           <div className="pt-3 border-t border-white/10 flex flex-col gap-2.5">
             <a
-              href={`https://wa.me/91${content.contact.whatsapp.replace(/[^0-9]/g, '')}?text=Hello%20Devlophic,%20I%20would%20like%20to%20discuss%20a%20website%20development%20project.`}
+              href={`https://wa.me/91${content.contact.whatsapp.replace(/[^0-9]/g, '')}?text=Hello%20ByqodX,%20I%20would%20like%20to%20discuss%20a%20website%20development%20project.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 font-semibold text-sm"
+              className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg bg-lime-950/60 border border-lime-500/40 text-lime-300 font-semibold text-sm"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Direct WhatsApp</span>

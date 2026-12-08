@@ -27,13 +27,13 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
   return (
     <section id="projects" className="py-24 relative overflow-hidden bg-[#0a0e17]/70">
       {/* Background Lighting */}
-      <div className="orb-glow w-[500px] h-[500px] top-1/4 -right-20 bg-cyan-600/10 pointer-events-none" />
-      <div className="orb-glow w-[400px] h-[400px] bottom-10 -left-20 bg-emerald-600/10 pointer-events-none" />
+      <div className="orb-glow w-[500px] h-[500px] top-1/4 -right-20 bg-lime-600/10 pointer-events-none" />
+      <div className="orb-glow w-[400px] h-[400px] bottom-10 -left-20 bg-lime-600/10 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-cyan-500/30 text-cyan-400 text-xs font-bold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-lime-500/30 text-lime-400 text-xs font-bold uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Our Work & Portfolio</span>
           </div>
@@ -53,7 +53,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all duration-200 ${
                 selectedCategory === cat
-                  ? 'bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-400 text-slate-950 font-bold shadow-lg shadow-cyan-500/20'
+                  ? 'bg-gradient-to-r from-lime-600 via-lime-400 to-yellow-300 text-slate-950 font-bold shadow-lg shadow-lime-500/20'
                   : 'bg-slate-900/90 border border-white/10 text-slate-400 hover:text-white hover:border-white/20'
               }`}
             >
@@ -67,28 +67,28 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
           {filteredProjects.map((project) => (
             <div
               key={project.id}
-              className="gradient-border-card rounded-2xl overflow-hidden flex flex-col group hover:border-cyan-400/40 transition-all duration-300"
+              className="gradient-border-card rounded-2xl overflow-hidden flex flex-col group hover:border-lime-400/40 transition-all duration-300"
             >
               {/* Project Image Container */}
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-950 border-b border-white/5">
                 <img
-                  src={project.imageUrl || '/devlophiclogo.jpeg'}
+                  src={project.imageUrl || '/uploads/logo.png'}
                   alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   onError={(e) => {
                     // Fallback to logo or clean gradient if external image fails
-                    (e.target as HTMLImageElement).src = '/devlophiclogo.jpeg';
+                    (e.target as HTMLImageElement).src = '/uploads/logo.png';
                   }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#080B10] via-transparent to-transparent opacity-80" />
 
                 {/* Badges on Image */}
                 <div className="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full bg-slate-950/80 border border-white/10 text-cyan-300 backdrop-blur-md">
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full bg-slate-950/80 border border-white/10 text-lime-300 backdrop-blur-md">
                     {project.category}
                   </span>
                   {project.featured && (
-                    <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 backdrop-blur-md">
+                    <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full bg-lime-950/80 border border-lime-400/40 text-lime-300 backdrop-blur-md">
                       Featured
                     </span>
                   )}
@@ -97,7 +97,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
                 {/* Quick inspect button */}
                 <button
                   onClick={() => setActiveModalProject(project)}
-                  className="absolute bottom-3 right-3 p-2 rounded-xl bg-slate-900/80 border border-white/20 text-white opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-md hover:bg-cyan-500 hover:text-black"
+                  className="absolute bottom-3 right-3 p-2 rounded-xl bg-slate-900/80 border border-white/20 text-white opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-md hover:bg-lime-500 hover:text-black"
                   title="View Details"
                 >
                   <Eye className="w-4 h-4" />
@@ -107,7 +107,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
               {/* Card Body */}
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="font-heading text-xl font-bold text-white mb-2 group-hover:text-cyan-300 transition-colors">
+                  <h3 className="font-heading text-xl font-bold text-white mb-2 group-hover:text-lime-300 transition-colors">
                     {project.title}
                   </h3>
                   <p className="text-slate-300 text-xs sm:text-sm line-clamp-3 mb-4 leading-relaxed">
@@ -135,7 +135,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
                         href={project.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500 hover:text-slate-950 transition-all flex items-center gap-1.5"
+                        className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-lime-950/80 border border-lime-500/40 text-lime-300 hover:bg-lime-500 hover:text-slate-950 transition-all flex items-center gap-1.5"
                       >
                         <span>Live Demo</span>
                         <ExternalLink className="w-3 h-3" />
@@ -145,7 +145,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
 
                   <button
                     onClick={() => setActiveModalProject(project)}
-                    className="text-xs font-semibold text-slate-400 hover:text-cyan-300 flex items-center gap-1 transition-colors"
+                    className="text-xs font-semibold text-slate-400 hover:text-lime-300 flex items-center gap-1 transition-colors"
                   >
                     <span>Overview</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -170,18 +170,18 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
 
             <div className="aspect-[16/9] rounded-xl overflow-hidden mb-6 bg-slate-950">
               <img
-                src={activeModalProject.imageUrl || '/devlophiclogo.jpeg'}
+                src={activeModalProject.imageUrl || '/uploads/logo.png'}
                 alt={activeModalProject.title}
                 className="w-full h-full object-cover"
               />
             </div>
 
             <div className="flex items-center gap-2 mb-3">
-              <span className="text-xs uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-cyan-950 border border-cyan-500/40 text-cyan-300">
+              <span className="text-xs uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-lime-950 border border-lime-500/40 text-lime-300">
                 {activeModalProject.category}
               </span>
               {activeModalProject.featured && (
-                <span className="text-xs uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-300">
+                <span className="text-xs uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-lime-950 border border-lime-500/40 text-lime-300">
                   Featured Build
                 </span>
               )}

@@ -236,20 +236,20 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         {/* Brand Header */}
         <div className="p-4 sm:p-5 flex items-center justify-between border-b border-white/10">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-blue-600 via-cyan-400 to-emerald-400">
+            <div className="w-9 h-9 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-lime-600 via-lime-400 to-yellow-300">
               <div className="w-full h-full bg-[#080B10] rounded-[10px] overflow-hidden flex items-center justify-center">
                 <img
-                  src="/devlophiclogo.jpeg"
-                  alt="Devlophic Logo"
+                  src="/uploads/logo.png"
+                  alt="ByqodX Logo"
                   className="w-full h-full object-contain"
                 />
               </div>
             </div>
             <div>
               <span className="font-heading font-extrabold text-lg text-white block">
-                Devlophic
+                ByqodX
               </span>
-              <span className="text-[10px] uppercase font-bold text-cyan-400 tracking-wider">
+              <span className="text-[10px] uppercase font-bold text-lime-400 tracking-wider">
                 Admin Control
               </span>
             </div>
@@ -269,7 +269,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('overview')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'overview'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -281,7 +281,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('brand')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'brand'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -293,7 +293,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('services')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'services'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -305,7 +305,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('technologies')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'technologies'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -317,7 +317,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('projects')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'projects'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -329,7 +329,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('contact')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'contact'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -341,7 +341,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('inquiries')}
             className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'inquiries'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -350,7 +350,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               <span>Inquiries</span>
             </div>
             {inquiries.filter((i) => i.status === 'unread').length > 0 && (
-              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-cyan-500 text-slate-950">
+              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-lime-500 text-slate-950">
                 {inquiries.filter((i) => i.status === 'unread').length}
               </span>
             )}
@@ -360,7 +360,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={() => setActiveTab('security')}
             className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
               activeTab === 'security'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-bold'
+                ? 'bg-lime-500/20 text-lime-300 border border-lime-500/30 font-bold'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
           >
@@ -397,7 +397,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           <div className="flex items-center gap-3">
             <h2 className="font-heading text-lg font-bold text-white capitalize">
               {activeTab === 'brand'
-                ? 'Company Brand & About Devlophic'
+                ? 'Company Brand & About ByqodX'
                 : activeTab === 'services'
                 ? 'Website Development Services'
                 : activeTab === 'technologies'
@@ -416,7 +416,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
           <div className="flex items-center gap-3">
             {saveSuccess && (
-              <span className="text-xs text-emerald-400 font-semibold flex items-center gap-1.5 animate-in fade-in">
+              <span className="text-xs text-lime-400 font-semibold flex items-center gap-1.5 animate-in fade-in">
                 <CheckCircle2 className="w-4 h-4" />
                 <span>Changes saved successfully</span>
               </span>
@@ -457,7 +457,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <div className="font-heading text-3xl font-extrabold text-white">
                     {inquiries.length}
                   </div>
-                  <span className="text-xs text-cyan-400 font-medium">
+                  <span className="text-xs text-lime-400 font-medium">
                     {inquiries.filter((i) => i.status === 'unread').length} unread
                   </span>
                 </div>
@@ -469,7 +469,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <div className="font-heading text-3xl font-extrabold text-white">
                     {content.projects.length}
                   </div>
-                  <span className="text-xs text-emerald-400 font-medium">
+                  <span className="text-xs text-lime-400 font-medium">
                     {content.projects.filter((p) => p.featured).length} featured
                   </span>
                 </div>
@@ -490,7 +490,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">
                     Contact WhatsApp
                   </span>
-                  <div className="font-heading text-lg font-bold text-emerald-400 truncate">
+                  <div className="font-heading text-lg font-bold text-lime-400 truncate">
                     {content.contact.whatsapp}
                   </div>
                   <span className="text-xs text-slate-400 truncate block">
@@ -502,8 +502,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               {/* Business Identity Summary Card */}
               <div className="gradient-border-card p-6 rounded-2xl space-y-4">
                 <h3 className="font-heading text-xl font-bold text-white flex items-center gap-2">
-                  <span>Devlophic Official Business Configuration</span>
-                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-cyan-950 text-cyan-300 border border-cyan-500/30">
+                  <span>ByqodX Official Business Configuration</span>
+                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-lime-950 text-lime-300 border border-lime-500/30">
                     Verified
                   </span>
                 </h3>
@@ -518,18 +518,18 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-900 border border-white/5 space-y-1">
                     <span className="font-bold text-white block">Contact Email:</span>
-                    <span className="text-cyan-300">{content.contact.email}</span>
+                    <span className="text-lime-300">{content.contact.email}</span>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-900 border border-white/5 space-y-1">
                     <span className="font-bold text-white block">WhatsApp / Phone:</span>
-                    <span className="text-emerald-300">{content.contact.phone}</span>
+                    <span className="text-lime-300">{content.contact.phone}</span>
                   </div>
                 </div>
 
                 <div className="pt-2 flex flex-wrap gap-3">
                   <button
                     onClick={() => setActiveTab('projects')}
-                    className="px-4 py-2 rounded-xl bg-cyan-950 border border-cyan-500/40 text-cyan-300 text-xs font-bold hover:bg-cyan-500 hover:text-black transition-all"
+                    className="px-4 py-2 rounded-xl bg-lime-950 border border-lime-500/40 text-lime-300 text-xs font-bold hover:bg-lime-500 hover:text-black transition-all"
                   >
                     Manage Projects & Live Demo URLs
                   </button>
@@ -554,7 +554,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
                 <div>
                   <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                    Brand Name (Fixed as Devlophic)
+                    Brand Name (Fixed as ByqodX)
                   </label>
                   <input
                     type="text"
@@ -572,7 +572,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     type="text"
                     value={content.tagline}
                     onChange={(e) => setContent({ ...content, tagline: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
 
@@ -584,7 +584,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     type="text"
                     value={content.heroHeading}
                     onChange={(e) => setContent({ ...content, heroHeading: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
 
@@ -596,15 +596,15 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     rows={3}
                     value={content.heroSubheading}
                     onChange={(e) => setContent({ ...content, heroSubheading: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
               </div>
 
-              {/* About Devlophic */}
+              {/* About ByqodX */}
               <div className="gradient-border-card p-6 rounded-2xl space-y-5">
                 <h3 className="font-heading text-lg font-bold text-white">
-                  About Devlophic Section
+                  About ByqodX Section
                 </h3>
 
                 <div>
@@ -620,7 +620,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         about: { ...content.about, title: e.target.value }
                       })
                     }
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
 
@@ -637,7 +637,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         about: { ...content.about, overview: e.target.value }
                       })
                     }
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
 
@@ -654,7 +654,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         about: { ...content.about, approach: e.target.value }
                       })
                     }
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                   />
                 </div>
               </div>
@@ -664,14 +664,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           {/* TAB 3: WEBSITE SERVICES */}
           {activeTab === 'services' && (
             <div className="space-y-6">
-              <div className="p-4 rounded-xl bg-cyan-950/40 border border-cyan-500/30 text-xs text-cyan-300">
-                <strong>Business Scope Rule:</strong> Devlophic provides exclusively Website Development services. You can configure and edit all 5 website development categories below.
+              <div className="p-4 rounded-xl bg-lime-950/40 border border-lime-500/30 text-xs text-lime-300">
+                <strong>Business Scope Rule:</strong> ByqodX provides exclusively Website Development services. You can configure and edit all 5 website development categories below.
               </div>
 
               {content.services.map((service, index) => (
                 <div key={service.id} className="gradient-border-card p-6 rounded-2xl space-y-4">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs uppercase font-extrabold tracking-wider px-2.5 py-1 rounded-md bg-white/5 text-cyan-400">
+                    <span className="text-xs uppercase font-extrabold tracking-wider px-2.5 py-1 rounded-md bg-white/5 text-lime-400">
                       Category #{index + 1}
                     </span>
                     <input
@@ -700,7 +700,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           updated[index].title = e.target.value;
                           setContent({ ...content, services: updated });
                         }}
-                        className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-cyan-400"
+                        className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-lime-400"
                       />
                     </div>
 
@@ -716,7 +716,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           updated[index].recommendedFor = e.target.value;
                           setContent({ ...content, services: updated });
                         }}
-                        className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-cyan-400"
+                        className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-lime-400"
                       />
                     </div>
                   </div>
@@ -733,7 +733,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         updated[index].description = e.target.value;
                         setContent({ ...content, services: updated });
                       }}
-                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -749,7 +749,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         updated[index].features = e.target.value.split('\n').filter((f) => f.trim() !== '');
                         setContent({ ...content, services: updated });
                       }}
-                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-cyan-400 font-mono"
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/10 text-sm text-white focus:outline-none focus:border-lime-400 font-mono"
                     />
                   </div>
                 </div>
@@ -811,7 +811,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               updated[catIdx].technologies[techIdx].tag = e.target.value;
                               setContent({ ...content, technologies: updated });
                             }}
-                            className="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-white/10 text-[10px] text-cyan-300"
+                            className="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-white/10 text-[10px] text-lime-300"
                           />
                           <button
                             onClick={() => {
@@ -873,7 +873,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       liveUrl: 'https://',
                       githubUrl: 'https://github.com/',
                       externalUrl: '',
-                      imageUrl: '/devlophiclogo.jpeg',
+                      imageUrl: '/uploads/logo.png',
                       featured: false,
                       order: content.projects.length + 1
                     });
@@ -896,7 +896,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div className="flex items-center gap-4">
                       <div className="w-16 h-12 rounded-xl bg-slate-950 overflow-hidden shrink-0 border border-white/10">
                         <img
-                          src={project.imageUrl || '/devlophiclogo.jpeg'}
+                          src={project.imageUrl || '/uploads/logo.png'}
                           alt={project.title}
                           className="w-full h-full object-cover"
                         />
@@ -906,11 +906,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           <h4 className="font-heading font-bold text-base text-white">
                             {project.title}
                           </h4>
-                          <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-cyan-950 text-cyan-300 border border-cyan-500/30">
+                          <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-lime-950 text-lime-300 border border-lime-500/30">
                             {project.category}
                           </span>
                           {project.featured && (
-                            <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-500/30">
+                            <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-lime-950 text-lime-300 border border-lime-500/30">
                               Featured
                             </span>
                           )}
@@ -927,7 +927,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="p-2 rounded-lg bg-slate-900 border border-white/10 text-cyan-400 hover:text-cyan-300"
+                          className="p-2 rounded-lg bg-slate-900 border border-white/10 text-lime-400 hover:text-lime-300"
                           title="Open Live Demo"
                         >
                           <ExternalLink className="w-4 h-4" />
@@ -949,7 +949,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           setEditingProject({ ...project });
                           setIsNewProject(false);
                         }}
-                        className="px-3 py-1.5 rounded-lg bg-cyan-950 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500 hover:text-black text-xs font-bold transition-all flex items-center gap-1.5"
+                        className="px-3 py-1.5 rounded-lg bg-lime-950 border border-lime-500/40 text-lime-300 hover:bg-lime-500 hover:text-black text-xs font-bold transition-all flex items-center gap-1.5"
                       >
                         <Edit className="w-3.5 h-3.5" />
                         <span>Edit</span>
@@ -972,7 +972,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           {activeTab === 'contact' && (
             <div className="space-y-6">
               <div className="p-4 rounded-xl bg-amber-950/40 border border-amber-500/30 text-xs text-amber-300">
-                <strong>Location Privacy Standard:</strong> As specified, no physical address, city, or location is displayed on Devlophic to maintain a location-independent freelance business presence.
+                <strong>Location Privacy Standard:</strong> As specified, no physical address, city, or location is displayed on ByqodX to maintain a location-independent freelance business presence.
               </div>
 
               <div className="gradient-border-card p-6 rounded-2xl space-y-4">
@@ -994,7 +994,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           contact: { ...content.contact, email: e.target.value }
                         })
                       }
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1015,7 +1015,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           }
                         })
                       }
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
                 </div>
@@ -1040,8 +1040,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           socials: { ...content.socials, instagram: e.target.value }
                         })
                       }
-                      placeholder="https://instagram.com/devlophic"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      placeholder="https://instagram.com/byqodx"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1059,7 +1059,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         })
                       }
                       placeholder="https://wa.me/917306614242"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1076,8 +1076,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           socials: { ...content.socials, github: e.target.value }
                         })
                       }
-                      placeholder="https://github.com/devlophic"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      placeholder="https://github.com/byqodx"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1094,8 +1094,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           socials: { ...content.socials, linkedin: e.target.value }
                         })
                       }
-                      placeholder="https://linkedin.com/company/devlophic"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      placeholder="https://linkedin.com/company/byqodx"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
                 </div>
@@ -1132,7 +1132,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div
                       key={inq.id}
                       className={`gradient-border-card p-5 rounded-2xl space-y-3 ${
-                        inq.status === 'unread' ? 'border-cyan-500/50 bg-cyan-950/20' : ''
+                        inq.status === 'unread' ? 'border-lime-500/50 bg-lime-950/20' : ''
                       }`}
                     >
                       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-white/5 pb-3">
@@ -1144,9 +1144,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                             <span
                               className={`text-[10px] uppercase font-bold px-2 py-0.5 rounded-full ${
                                 inq.status === 'unread'
-                                  ? 'bg-cyan-500 text-slate-950'
+                                  ? 'bg-lime-500 text-slate-950'
                                   : inq.status === 'contacted'
-                                  ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/40'
+                                  ? 'bg-lime-950 text-lime-300 border border-lime-500/40'
                                   : 'bg-white/10 text-slate-400'
                               }`}
                             >
@@ -1180,14 +1180,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                         <div className="flex items-center gap-1.5 text-slate-300">
-                          <Mail className="w-3.5 h-3.5 text-cyan-400" />
+                          <Mail className="w-3.5 h-3.5 text-lime-400" />
                           <a href={`mailto:${inq.email}`} className="hover:underline">
                             {inq.email}
                           </a>
                         </div>
                         {inq.phone && (
                           <div className="flex items-center gap-1.5 text-slate-300">
-                            <Phone className="w-3.5 h-3.5 text-emerald-400" />
+                            <Phone className="w-3.5 h-3.5 text-lime-400" />
                             <a href={`tel:${inq.phone}`} className="hover:underline">
                               {inq.phone}
                             </a>
@@ -1206,12 +1206,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       {/* Quick Reply Actions */}
                       <div className="pt-2 flex flex-wrap items-center gap-2">
                         <a
-                          href={`mailto:${inq.email}?subject=Devlophic%20Website%20Development%20Inquiry%20Response&body=Hi%20${encodeURIComponent(
+                          href={`mailto:${inq.email}?subject=ByqodX%20Website%20Development%20Inquiry%20Response&body=Hi%20${encodeURIComponent(
                             inq.name
-                          )},%0A%0AThank%20you%20for%20reaching%20out%20to%20Devlophic%20regarding%20your%20${encodeURIComponent(
+                          )},%0A%0AThank%20you%20for%20reaching%20out%20to%20ByqodX%20regarding%20your%20${encodeURIComponent(
                             inq.serviceCategory
                           )}%20project...`}
-                          className="px-3 py-1.5 rounded-lg bg-cyan-950 border border-cyan-500/30 text-cyan-300 hover:bg-cyan-500 hover:text-black text-xs font-semibold flex items-center gap-1.5"
+                          className="px-3 py-1.5 rounded-lg bg-lime-950 border border-lime-500/30 text-lime-300 hover:bg-lime-500 hover:text-black text-xs font-semibold flex items-center gap-1.5"
                         >
                           <Mail className="w-3.5 h-3.5" />
                           <span>Reply via Email</span>
@@ -1221,10 +1221,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           <a
                             href={`https://wa.me/${inq.phone.replace(/[^0-9]/g, '')}?text=Hi%20${encodeURIComponent(
                               inq.name
-                            )},%20this%20is%20Devlophic%20following%20up%20on%20your%20website%20development%20inquiry.`}
+                            )},%20this%20is%20ByqodX%20following%20up%20on%20your%20website%20development%20inquiry.`}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-3 py-1.5 rounded-lg bg-emerald-950 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500 hover:text-black text-xs font-semibold flex items-center gap-1.5"
+                            className="px-3 py-1.5 rounded-lg bg-lime-950 border border-lime-500/30 text-lime-300 hover:bg-lime-500 hover:text-black text-xs font-semibold flex items-center gap-1.5"
                           >
                             <MessageSquare className="w-3.5 h-3.5" />
                             <span>Reply via WhatsApp</span>
@@ -1243,7 +1243,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             <div className="space-y-6 max-w-xl">
               <div className="gradient-border-card p-6 rounded-2xl space-y-4">
                 <h3 className="font-heading text-lg font-bold text-white flex items-center gap-2">
-                  <Lock className="w-4 h-4 text-cyan-400" />
+                  <Lock className="w-4 h-4 text-lime-400" />
                   <span>Update Admin Master Password</span>
                 </h3>
                 <p className="text-xs text-slate-400">
@@ -1255,7 +1255,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     className={`p-3 rounded-xl text-xs flex items-center gap-2 ${
                       passwordMsg.isError
                         ? 'bg-red-950/70 border border-red-500/30 text-red-300'
-                        : 'bg-emerald-950/70 border border-emerald-500/30 text-emerald-300'
+                        : 'bg-lime-950/70 border border-lime-500/30 text-lime-300'
                     }`}
                   >
                     {passwordMsg.isError ? (
@@ -1277,7 +1277,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       required
                       value={currentPassword}
                       onChange={(e) => setCurrentPassword(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1290,7 +1290,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       required
                       value={newPassword}
                       onChange={(e) => setNewPassword(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1303,7 +1303,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       required
                       value={confirmPassword}
                       onChange={(e) => setConfirmPassword(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                     />
                   </div>
 
@@ -1346,7 +1346,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   required
                   value={editingProject.title}
                   onChange={(e) => setEditingProject({ ...editingProject, title: e.target.value })}
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 />
               </div>
 
@@ -1362,7 +1362,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       category: e.target.value
                     })
                   }
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 >
                   <option value="Business Website">Business Website</option>
                   <option value="Portfolio Website">Portfolio Website</option>
@@ -1383,7 +1383,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 onChange={(e) =>
                   setEditingProject({ ...editingProject, shortDescription: e.target.value })
                 }
-                className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
               />
             </div>
 
@@ -1397,7 +1397,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 onChange={(e) =>
                   setEditingProject({ ...editingProject, fullDescription: e.target.value })
                 }
-                className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
               />
             </div>
 
@@ -1413,7 +1413,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   onChange={(e) =>
                     setEditingProject({ ...editingProject, liveUrl: e.target.value })
                   }
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 />
               </div>
 
@@ -1423,12 +1423,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 </label>
                 <input
                   type="url"
-                  placeholder="https://github.com/devlophic/..."
+                  placeholder="https://github.com/byqodx/..."
                   value={editingProject.githubUrl}
                   onChange={(e) =>
                     setEditingProject({ ...editingProject, githubUrl: e.target.value })
                   }
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 />
               </div>
             </div>
@@ -1445,7 +1445,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   onChange={(e) =>
                     setEditingProject({ ...editingProject, externalUrl: e.target.value })
                   }
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 />
               </div>
 
@@ -1463,7 +1463,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       tags: e.target.value.split(',').map((t) => t.trim()).filter(Boolean)
                     })
                   }
-                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
+                  className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
                 />
               </div>
             </div>
@@ -1480,10 +1480,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   onChange={(e) =>
                     setEditingProject({ ...editingProject, imageUrl: e.target.value })
                   }
-                  className="flex-1 px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cyan-400"
-                  placeholder="https://... or /devlophiclogo.jpeg"
+                  className="flex-1 px-3.5 py-2 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-lime-400"
+                  placeholder="https://... or /uploads/logo.png"
                 />
-                <label className="px-4 py-2 rounded-xl bg-cyan-950 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500 hover:text-black text-xs font-bold cursor-pointer flex items-center gap-1.5 transition-all">
+                <label className="px-4 py-2 rounded-xl bg-lime-950 border border-lime-500/40 text-lime-300 hover:bg-lime-500 hover:text-black text-xs font-bold cursor-pointer flex items-center gap-1.5 transition-all">
                   <Upload className="w-3.5 h-3.5" />
                   <span>{uploadingImage ? 'Uploading...' : 'Upload'}</span>
                   <input
@@ -1505,7 +1505,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 onChange={(e) =>
                   setEditingProject({ ...editingProject, featured: e.target.checked })
                 }
-                className="w-4 h-4 rounded bg-slate-900 border-white/20 text-cyan-500 focus:ring-0"
+                className="w-4 h-4 rounded bg-slate-900 border-white/20 text-lime-500 focus:ring-0"
               />
               <label htmlFor="featuredCheck" className="text-xs font-semibold text-slate-300">
                 Mark as Featured Project on homepage

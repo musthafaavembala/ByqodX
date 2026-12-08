@@ -36,17 +36,17 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
           {/* Brand Info */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-blue-600 via-cyan-400 to-emerald-400">
+              <div className="w-10 h-10 rounded-xl overflow-hidden p-[2px] bg-gradient-to-tr from-lime-600 via-lime-400 to-yellow-300">
                 <div className="w-full h-full bg-[#080B10] rounded-[10px] overflow-hidden flex items-center justify-center">
                   <img
-                    src="/devlophiclogo.jpeg"
-                    alt="Devlophic Logo"
+                    src="/uploads/logo.png"
+                    alt="ByqodX Logo"
                     className="w-full h-full object-contain"
                   />
                 </div>
               </div>
               <span className="font-heading font-extrabold text-2xl text-white tracking-tight">
-                {content.brandName || 'Devlophic'}
+                {content.brandName || 'ByqodX'}
               </span>
             </div>
 
@@ -64,27 +64,27 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
-                <a href="#services" className="hover:text-cyan-400 transition-colors">
+                <a href="#services" className="hover:text-lime-400 transition-colors">
                   Business Websites
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-cyan-400 transition-colors">
+                <a href="#services" className="hover:text-lime-400 transition-colors">
                   Portfolio Websites
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-cyan-400 transition-colors">
+                <a href="#services" className="hover:text-lime-400 transition-colors">
                   Landing Page Websites
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-cyan-400 transition-colors">
+                <a href="#services" className="hover:text-lime-400 transition-colors">
                   E-commerce Websites
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-cyan-400 transition-colors">
+                <a href="#services" className="hover:text-lime-400 transition-colors">
                   Custom Websites
                 </a>
               </li>
@@ -98,7 +98,7 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
             </h4>
             <div className="space-y-2 text-xs text-slate-400">
               <div className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-cyan-400 shrink-0" />
+                <Mail className="w-4 h-4 text-lime-400 shrink-0" />
                 <a
                   href={`mailto:${content.contact.email}`}
                   className="hover:text-white transition-colors"
@@ -107,7 +107,7 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
                 </a>
               </div>
               <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
+                <Phone className="w-4 h-4 text-lime-400 shrink-0" />
                 <a
                   href={`tel:${content.contact.phone}`}
                   className="hover:text-white transition-colors"
@@ -116,12 +116,12 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
                 </a>
               </div>
               <div className="flex items-center gap-2">
-                <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+                <MessageCircle className="w-4 h-4 text-lime-400 shrink-0" />
                 <a
                   href={`https://wa.me/91${content.contact.whatsapp.replace(/[^0-9]/g, '')}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-emerald-400 hover:text-emerald-300 font-medium transition-colors"
+                  className="text-lime-400 hover:text-lime-300 font-medium transition-colors"
                 >
                   Direct WhatsApp Chat
                 </a>
@@ -133,7 +133,7 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex items-center gap-2">
-            <span>&copy; {new Date().getFullYear()} {content.brandName || 'Devlophic'}. All rights reserved.</span>
+            <span>&copy; {new Date().getFullYear()} {content.brandName || 'ByqodX'}. All rights reserved.</span>
             <span>&bull;</span>
             <span className="text-slate-400">Official Website Development Studio</span>
           </div>
@@ -179,7 +179,7 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
                 title="WhatsApp"
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-900 text-slate-400 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+                className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-900 text-slate-400 transition-all duration-200 hover:-translate-y-0.5 hover:border-lime-500/40 hover:text-lime-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400"
               >
                 <WhatsAppBrandIcon className="h-5 w-5" />
               </a>

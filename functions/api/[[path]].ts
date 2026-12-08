@@ -65,7 +65,7 @@ async function handleLogin(context: PagesContext): Promise<Response> {
   return jsonResponse({
     success: true,
     token: await signAdminToken(context.env, body.username),
-    user: { username: body.username, role: 'admin', brand: 'Devlophic' }
+    user: { username: body.username, role: 'admin', brand: 'ByqodX' }
   });
 }
 
@@ -115,7 +115,7 @@ async function handleContact(context: PagesContext): Promise<Response> {
 
   return jsonResponse({
     success: true,
-    message: 'Inquiry received successfully. The Devlophic team will get back to you shortly.',
+    message: 'Inquiry received successfully. The ByqodX team will get back to you shortly.',
     submissionId: id
   }, 201);
 }
@@ -176,7 +176,7 @@ async function handleProjects(context: PagesContext, id?: string): Promise<Respo
       liveUrl: typeof body.liveUrl === 'string' ? body.liveUrl : '',
       githubUrl: typeof body.githubUrl === 'string' ? body.githubUrl : '',
       externalUrl: typeof body.externalUrl === 'string' ? body.externalUrl : '',
-      imageUrl: typeof body.imageUrl === 'string' ? body.imageUrl : '/devlophiclogo.jpeg',
+      imageUrl: typeof body.imageUrl === 'string' ? body.imageUrl : '/uploads/logo.png',
       featured: Boolean(body.featured),
       order: content.projects.length + 1
     };

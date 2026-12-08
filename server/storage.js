@@ -12,16 +12,16 @@ if (!fs.existsSync(DATA_DIR)) {
   fs.mkdirSync(DATA_DIR, { recursive: true });
 }
 
-// Initial Default Content matching all Devlophic brand specifications
+// Initial Default Content matching all ByqodX brand specifications
 const initialContent = {
-  brandName: "Devlophic",
+  brandName: "ByqodX",
   tagline: "High-Performance Website Development for Forward-Thinking Brands",
   heroHeading: "We Build Fast, High-Converting Websites That Grow Your Business",
   heroSubheading: "",
   about: {
-    title: "About Devlophic",
+    title: "About ByqodX",
     headline: "Engineering Digital Excellence for Ambitious Companies",
-    overview: "Devlophic is a dedicated freelance website development company focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
+    overview: "ByqodX is a dedicated freelance website development company focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
     approach: "We believe a great website is more than just clean aesthetics: it is your business's most valuable asset. That is why our development process couples precision engineering with modern architectural standards, ensuring lightning-quick load speeds, seamless responsiveness across all screen sizes, and intuitive user experiences.",
     corePillars: [
       {
@@ -43,17 +43,17 @@ const initialContent = {
     ]
   },
   contact: {
-    email: "devlophic@gmail.com",
+    email: "byqodx@gmail.com",
     phone: "7306614242",
     whatsapp: "7306614242",
     whatsappDirectUrl: "https://wa.me/917306614242"
   },
   socials: {
-    instagram: "https://instagram.com/devlophic",
+    instagram: "https://instagram.com/byqodx",
     whatsapp: "https://wa.me/917306614242",
-    github: "https://github.com/devlophic",
-    linkedin: "https://linkedin.com/company/devlophic",
-    twitter: "https://x.com/devlophic"
+    github: "https://github.com/byqodx",
+    linkedin: "https://linkedin.com/company/byqodx",
+    twitter: "https://x.com/byqodx"
   },
   services: [
     {
@@ -185,8 +185,8 @@ const initialContent = {
       fullDescription: "A comprehensive business platform engineered for high-growth enterprises. Features dynamic service catalogs, interactive ROI calculators, high-conversion contact pathways, and seamless responsive design.",
       tags: ["React", "TypeScript", "Tailwind CSS", "Node.js", "SEO Optimized"],
       liveUrl: "/demo/apex-nexus",
-      githubUrl: "https://github.com/devlophic/apex-nexus-web",
-      externalUrl: "https://devlophic.com",
+      githubUrl: "https://github.com/byqodx/apex-nexus-web",
+      externalUrl: "https://byqodx.com",
       imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
       featured: true,
       order: 1
@@ -199,8 +199,8 @@ const initialContent = {
       fullDescription: "Bespoke digital portfolio engineered for design studios and creative agencies. Highlights include dynamic portfolio filters, fluid lightbox galleries, dark-mode first aesthetic, and frictionless client inquiry capture.",
       tags: ["Next.js", "Tailwind CSS", "Framer Motion", "Responsive Design"],
       liveUrl: "/demo/velox-studio",
-      githubUrl: "https://github.com/devlophic/velox-portfolio",
-      externalUrl: "https://devlophic.com",
+      githubUrl: "https://github.com/byqodx/velox-portfolio",
+      externalUrl: "https://byqodx.com",
       imageUrl: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200&auto=format&fit=crop",
       featured: true,
       order: 2
@@ -213,8 +213,8 @@ const initialContent = {
       fullDescription: "Engineered specifically for conversion optimization. Delivers 98+ Google Lighthouse scores, modular testimonial carousels, dynamic pricing toggle, and integrated email waitlist capture.",
       tags: ["React", "Tailwind CSS", "Analytics", "Sub-Second Load"],
       liveUrl: "/demo/novapay",
-      githubUrl: "https://github.com/devlophic/novapay-landing",
-      externalUrl: "https://devlophic.com",
+      githubUrl: "https://github.com/byqodx/novapay-landing",
+      externalUrl: "https://byqodx.com",
       imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
       featured: true,
       order: 3
@@ -227,8 +227,8 @@ const initialContent = {
       fullDescription: "A high-conversion digital storefront built for modern direct-to-consumer sales. Includes instant client-side cart updates, secure multi-currency payment checkout, automated stock alerts, and lightning-fast product pages.",
       tags: ["React", "Node.js", "Stripe API", "Tailwind CSS", "E-commerce"],
       liveUrl: "/demo/luxevibe",
-      githubUrl: "https://github.com/devlophic/luxevibe-commerce",
-      externalUrl: "https://devlophic.com",
+      githubUrl: "https://github.com/byqodx/luxevibe-commerce",
+      externalUrl: "https://byqodx.com",
       imageUrl: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1200&auto=format&fit=crop",
       featured: true,
       order: 4
@@ -241,8 +241,8 @@ const initialContent = {
       fullDescription: "Tailored custom web solution built to replace manual administrative workflows. Includes secure authenticated client dashboards, real-time project milestone tracking, document exchange, and automated email notifications.",
       tags: ["TypeScript", "React", "Express.js", "REST API", "Auth"],
       liveUrl: "/demo/synapse-portal",
-      githubUrl: "https://github.com/devlophic/synapse-portal",
-      externalUrl: "https://devlophic.com",
+      githubUrl: "https://github.com/byqodx/synapse-portal",
+      externalUrl: "https://byqodx.com",
       imageUrl: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1200&auto=format&fit=crop",
       featured: false,
       order: 5

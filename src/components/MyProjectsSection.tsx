@@ -16,7 +16,7 @@ export const MyProjectsSection: React.FC = () => (
   <section id="my-projects" className="py-16 sm:py-20 bg-[#080B10]">
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="mb-8">
-        <p className="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">
+        <p className="text-xs font-bold uppercase tracking-wider text-lime-400 mb-2">
           Selected work
         </p>
         <h2 className="font-heading text-2xl sm:text-3xl font-bold text-white">
@@ -37,7 +37,7 @@ export const MyProjectsSection: React.FC = () => (
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-1.5 rounded-lg border border-cyan-500/40 bg-cyan-950/60 px-3 py-2 text-xs font-semibold text-cyan-300 transition-colors hover:bg-cyan-500 hover:text-slate-950"
+              className="shrink-0 inline-flex items-center gap-1.5 rounded-lg border border-lime-500/40 bg-lime-950/60 px-3 py-2 text-xs font-semibold text-lime-300 transition-colors hover:bg-lime-500 hover:text-slate-950"
             >
               Live Website
               <ExternalLink className="w-3.5 h-3.5" />
