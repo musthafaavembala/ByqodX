@@ -21,7 +21,7 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
   const navLinks = [
     { name: 'Services', href: '#services' },
     { name: 'Technologies', href: '#technologies' },
-    { name: 'Portfolio', href: '#projects' },
+    { name: 'Live Demo', href: '#projects' },
     { name: 'About ByqodX', href: '#about' },
     { name: 'Contact', href: '#contact' }
   ];
