@@ -330,7 +330,7 @@ export function App() {
 
         <MyProjectsSection />
 
-        {/* Our Projects / Portfolio */}
+        {/* Live Demos */}
         <ProjectsSection
           projects={content.projects.filter(
             (project) => project.id !== 'proj-6' && project.id !== 'proj-7'

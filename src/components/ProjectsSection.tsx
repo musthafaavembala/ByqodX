@@ -33,16 +33,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-lime-500/30 text-lime-400 text-xs font-bold uppercase tracking-wider mb-4">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Our Work & Portfolio</span>
-          </div>
           <h2 className="font-heading text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-5">
-            Our <span className="gradient-text">Projects</span>
+            <span className="gradient-text">Live Demos</span>
           </h2>
-          <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-            A curated showcase of digital projects engineered for performance, responsiveness, and brand impact. Every build is customized for maximum client results.
-          </p>
         </div>
 
         {/* Filter Pills */}
