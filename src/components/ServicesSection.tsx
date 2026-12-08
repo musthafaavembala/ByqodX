@@ -64,13 +64,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lime-950/60 border border-lime-500/30 text-lime-400 text-xs font-bold uppercase tracking-wider mb-4">
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>Dedicated Website Development</span>
+            <span>Dedicated Digital Studio</span>
           </div>
           <h2 className="font-heading text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-5">
-            Website Development <span className="gradient-text">Services</span>
+            Digital Studio <span className="gradient-text">Services</span>
           </h2>
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-            ByqodX specializes strictly in high-performance website development. Whether you need a corporate presence, a high-converting landing page, or a bespoke web application, we engineer every project from the ground up.
+            ByqodX specializes in high-performance digital experiences. Whether you need a corporate presence, a high-converting landing page, or a bespoke web application, we engineer every project from the ground up.
           </p>
         </div>
 

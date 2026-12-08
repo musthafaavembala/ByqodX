@@ -52,12 +52,12 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
 
             <p className="text-slate-400 text-xs sm:text-sm max-w-sm leading-relaxed">
               {content.tagline ||
-                'High-Performance Website Development for Forward-Thinking Brands. Engineered for speed, clean architecture, and measurable business growth.'}
+                'High-Performance Digital Experiences for Forward-Thinking Brands. Engineered for speed, clean architecture, and measurable business growth.'}
             </p>
 
           </div>
 
-          {/* Website Development Categories Links */}
+          {/* Digital Studio Categories Links */}
           <div className="lg:col-span-3 space-y-3">
             <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
               Website Solutions
@@ -135,7 +135,7 @@ export const Footer: React.FC<FooterProps> = ({ content }) => {
           <div className="flex items-center gap-2">
             <span>&copy; {new Date().getFullYear()} {content.brandName || 'ByqodX'}. All rights reserved.</span>
             <span>&bull;</span>
-            <span className="text-slate-400">Official Website Development Studio</span>
+            <span className="text-slate-400">Official Digital Studio</span>
           </div>
 
           <div className="flex items-center gap-4">

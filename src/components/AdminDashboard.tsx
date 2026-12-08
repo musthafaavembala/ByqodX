@@ -399,7 +399,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               {activeTab === 'brand'
                 ? 'Company Brand & About ByqodX'
                 : activeTab === 'services'
-                ? 'Website Development Services'
+                ? 'Digital Studio Services'
                 : activeTab === 'technologies'
                 ? 'Technologies & Expertise'
                 : activeTab === 'projects'
@@ -514,7 +514,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-900 border border-white/5 space-y-1">
                     <span className="font-bold text-white block">Business Model:</span>
-                    <span>Freelance Website Development Studio</span>
+                    <span>Freelance Digital Studio</span>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-900 border border-white/5 space-y-1">
                     <span className="font-bold text-white block">Contact Email:</span>
@@ -665,7 +665,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           {activeTab === 'services' && (
             <div className="space-y-6">
               <div className="p-4 rounded-xl bg-lime-950/40 border border-lime-500/30 text-xs text-lime-300">
-                <strong>Business Scope Rule:</strong> ByqodX provides exclusively Website Development services. You can configure and edit all 5 website development categories below.
+                <strong>Business Scope Rule:</strong> ByqodX provides exclusively Digital Studio services. You can configure and edit all 5 digital studio categories below.
               </div>
 
               {content.services.map((service, index) => (
@@ -1352,7 +1352,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
               <div>
                 <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                  Website Development Category *
+                  Digital Studio Category *
                 </label>
                 <select
                   value={editingProject.category}

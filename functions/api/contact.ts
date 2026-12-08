@@ -67,7 +67,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
           name,
           email,
           typeof body.phone === 'string' ? body.phone.trim() : '',
-          typeof body.serviceCategory === 'string' ? body.serviceCategory : 'Website Development',
+          typeof body.serviceCategory === 'string' ? body.serviceCategory : 'Digital Studio',
           message,
           createdAt
         ).run();

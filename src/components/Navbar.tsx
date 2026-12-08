@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ content }) => {
                 <span className="inline-block w-2 h-2 rounded-full bg-lime-400 animate-pulse"></span>
               </span>
               <span className="text-[10px] uppercase font-semibold tracking-wider text-lime-400/90 -mt-1">
-                Website Development
+                Digital Studio
               </span>
             </div>
           </a>

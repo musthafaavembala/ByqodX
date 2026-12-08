@@ -305,7 +305,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           <div className="lg:col-span-7">
             <div className="gradient-border-card p-6 sm:p-8 rounded-2xl">
               <h3 className="font-heading text-2xl font-bold text-white mb-2">
-                Request a Website Development Quote
+                Request a Digital Studio Quote
               </h3>
               <p className="text-slate-400 text-xs sm:text-sm mb-6">
                 Tell us about your brand and website requirements. We will analyze your needs and provide a clear project plan.
@@ -431,7 +431,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
                     <div>
                       <label className="block text-xs font-semibold text-slate-300 mb-1.5">
-                        Website Development Category *
+                        Digital Studio Category *
                       </label>
                       <select
                         required

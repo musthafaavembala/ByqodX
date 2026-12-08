@@ -55,7 +55,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ about, brandName }) 
             </h3>
 
             <p className="text-slate-300 text-sm leading-relaxed mb-6">
-              At ByqodX, we view website development through a lens of engineering precision and strategic business growth. We do not use bloated multi-purpose themes or sluggish page builders—we build modern, custom-coded web architectures that load instantly and convert visitors into clients.
+              At ByqodX, we approach digital products through a lens of engineering precision and strategic business growth. We do not use bloated multi-purpose themes or sluggish page builders—we build modern, custom-coded web architectures that load instantly and convert visitors into clients.
             </p>
 
             <div className="w-full grid grid-cols-2 gap-3 pt-4 border-t border-white/10 text-left">

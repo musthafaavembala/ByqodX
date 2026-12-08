@@ -14,13 +14,13 @@ import { ProjectDemo } from './components/ProjectDemo';
 // Fallback initial content in case API is temporarily waiting
 const fallbackContent: WebsiteContent = {
   brandName: "ByqodX",
-  tagline: "High-Performance Website Development for Forward-Thinking Brands",
+  tagline: "High-Performance Digital Experiences for Forward-Thinking Brands",
   heroHeading: "We Build Fast, High-Converting Websites That Grow Your Business",
   heroSubheading: "",
   about: {
     title: "About ByqodX",
     headline: "Engineering Digital Excellence for Ambitious Companies",
-    overview: "ByqodX is a dedicated freelance website development company focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
+    overview: "ByqodX is a dedicated freelance digital studio focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
     approach: "We believe a great website is more than just clean aesthetics: it is your business's most valuable asset. That is why our development process couples precision engineering with modern architectural standards, ensuring lightning-quick load speeds, seamless responsiveness across all screen sizes, and intuitive user experiences.",
     corePillars: [
       {
@@ -319,7 +319,7 @@ export function App() {
       <main className="flex-grow">
         <Hero content={content} />
 
-        {/* Website Development Services */}
+        {/* Digital Studio Services */}
         <ServicesSection
           services={content.services}
           onSelectServiceForQuote={(srvTitle) => setSelectedServicePreset(srvTitle)}

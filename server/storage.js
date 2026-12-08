@@ -15,13 +15,13 @@ if (!fs.existsSync(DATA_DIR)) {
 // Initial Default Content matching all ByqodX brand specifications
 const initialContent = {
   brandName: "ByqodX",
-  tagline: "High-Performance Website Development for Forward-Thinking Brands",
+  tagline: "High-Performance Digital Experiences for Forward-Thinking Brands",
   heroHeading: "We Build Fast, High-Converting Websites That Grow Your Business",
   heroSubheading: "",
   about: {
     title: "About ByqodX",
     headline: "Engineering Digital Excellence for Ambitious Companies",
-    overview: "ByqodX is a dedicated freelance website development company focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
+    overview: "ByqodX is a dedicated freelance digital studio focused on delivering custom, high-impact web solutions. We specialize exclusively in building digital flagships—from high-converting marketing landing pages to full-scale e-commerce stores and custom business web applications.",
     approach: "We believe a great website is more than just clean aesthetics: it is your business's most valuable asset. That is why our development process couples precision engineering with modern architectural standards, ensuring lightning-quick load speeds, seamless responsiveness across all screen sizes, and intuitive user experiences.",
     corePillars: [
       {

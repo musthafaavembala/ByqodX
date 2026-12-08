@@ -8,7 +8,7 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ content }) => {
   const heroSubheading = content.heroSubheading.startsWith(
-    'ByqodX is a premier freelance website development studio.'
+    'ByqodX is a premier freelance digital studio.'
   ) ? '' : content.heroSubheading;
 
   return (
@@ -37,7 +37,7 @@ export const Hero: React.FC<HeroProps> = ({ content }) => {
               className="w-5 h-5 rounded-md object-contain"
             />
             <span className="text-xs uppercase font-bold tracking-widest text-lime-300">
-              ByqodX &bull; Official Website Development
+              ByqodX &bull; Official Digital Studio
             </span>
             <span className="w-1.5 h-1.5 rounded-full bg-lime-400"></span>
           </div>
@@ -85,7 +85,7 @@ export const Hero: React.FC<HeroProps> = ({ content }) => {
                 <Layout className="w-4 h-4 text-lime-400" />
                 <h4 className="text-xs font-bold text-white uppercase tracking-wider">Website Exclusive</h4>
               </div>
-              <p className="text-xs text-slate-400">100% dedicated to high-performance website development.</p>
+              <p className="text-xs text-slate-400">100% dedicated to high-performance digital experiences.</p>
             </div>
 
             <div className="gradient-border-card p-4 rounded-xl">

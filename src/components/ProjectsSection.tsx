@@ -41,7 +41,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) =>
             Our <span className="gradient-text">Projects</span>
           </h2>
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-            A curated showcase of website development projects engineered for performance, responsiveness, and brand impact. Every build is customized for maximum client results.
+            A curated showcase of digital projects engineered for performance, responsiveness, and brand impact. Every build is customized for maximum client results.
           </p>
         </div>
 

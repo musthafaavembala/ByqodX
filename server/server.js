@@ -137,7 +137,7 @@ app.post('/api/contact', (req, res) => {
       name: name.trim(),
       email: email.trim().toLowerCase(),
       phone: phone ? phone.trim() : '',
-      serviceCategory: serviceCategory || 'Website Development',
+      serviceCategory: serviceCategory || 'Digital Studio',
       message: message.trim(),
       createdAt: new Date().toISOString(),
       status: 'unread'
