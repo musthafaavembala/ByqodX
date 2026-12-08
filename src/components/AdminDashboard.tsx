@@ -399,7 +399,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               {activeTab === 'brand'
                 ? 'Company Brand & About ByqodX'
                 : activeTab === 'services'
-                ? 'Digital Studio Services'
+                ? 'Web & App Studio Services'
                 : activeTab === 'technologies'
                 ? 'Technologies & Expertise'
                 : activeTab === 'projects'

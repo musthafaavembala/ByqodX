@@ -319,7 +319,7 @@ export function App() {
       <main className="flex-grow">
         <Hero content={content} />
 
-        {/* Digital Studio Services */}
+        {/* Web & App Studio Services */}
         <ServicesSection
           services={content.services}
           onSelectServiceForQuote={(srvTitle) => setSelectedServicePreset(srvTitle)}
